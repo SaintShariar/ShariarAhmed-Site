@@ -18,7 +18,7 @@ const PLACES = {
     name: 'Atlanta, GA',
     lat: 33.749,
     lng: -84.388,
-    status: 'Flying to Atlanta — Atlanta Police Department and Southern chapter.'
+    status: 'Flying to Atlanta — Public Service and Building in the South.'
   },
   buffalo: {
     id: 'buffalo',
