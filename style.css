@@ -586,6 +586,12 @@ h2 {
 .timeline-item--alt .timeline-media { order: 2; }
 .timeline-item--alt .timeline-story { order: 1; }
 
+.timeline-item--text .timeline-story { grid-column: 2; }
+
+@media (max-width: 768px) {
+  .timeline-item--text .timeline-story { grid-column: auto; }
+}
+
 .timeline-media {
   position: relative;
   margin: 0;
