@@ -848,6 +848,8 @@ h2 {
   gap: 1.25rem;
 }
 
+.focus-grid--two { grid-template-columns: repeat(2, 1fr); }
+
 .focus-card {
   position: relative;
   padding: 2rem 1.75rem;
