@@ -588,6 +588,11 @@ h2 {
 
 .timeline-item--text .timeline-story { grid-column: 2; }
 
+.timeline-item--text:first-child + .timeline-item .timeline-media > img {
+  object-position: center center;
+  min-height: 380px;
+}
+
 @media (max-width: 768px) {
   .timeline-item--text .timeline-story { grid-column: auto; }
 }
