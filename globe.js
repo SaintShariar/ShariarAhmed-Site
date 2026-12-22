@@ -11,21 +11,21 @@ const PLACES = {
     name: 'Brooklyn, NY',
     lat: 40.6782,
     lng: -73.9442,
-    status: 'Flying to Brooklyn — Home and Roots.'
+    status: 'Brooklyn — Home and Roots.'
   },
   atlanta: {
     id: 'atlanta',
     name: 'Atlanta, GA',
     lat: 33.749,
     lng: -84.388,
-    status: 'Flying to Atlanta — Public Service and Building in the South.'
+    status: 'Atlanta — Public Service and Building in the South.'
   },
   buffalo: {
     id: 'buffalo',
     name: 'Buffalo, NY',
     lat: 42.8864,
     lng: -78.8784,
-    status: 'Flying to Buffalo — University and Engineering foundation.'
+    status: 'Buffalo — University and Engineering foundation.'
   }
 };
 
