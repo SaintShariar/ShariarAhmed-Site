@@ -11,7 +11,7 @@ const PLACES = {
     name: 'Brooklyn, NY',
     lat: 40.6782,
     lng: -73.9442,
-    status: 'Flying to Brooklyn — roots, Banneker Academy, the start of the path.'
+    status: 'Flying to Brooklyn — Home and Roots.'
   },
   atlanta: {
     id: 'atlanta',
@@ -25,7 +25,7 @@ const PLACES = {
     name: 'Buffalo, NY',
     lat: 42.8864,
     lng: -78.8784,
-    status: 'Flying to Buffalo — University at Buffalo & Buffalo State.'
+    status: 'Flying to Buffalo — University and Engineering foundation.'
   }
 };
 
